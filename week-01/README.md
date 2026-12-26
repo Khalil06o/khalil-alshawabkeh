@@ -20,7 +20,7 @@
 
 ## Deliverables
 
-### 1. Output of `tree ~/ros2_workspace`
+### 1. Output of `tree ros2_workspace`
 Full file: [workspace_structure.txt](workspace_structure.txt)
 
 ```text

@@ -49,6 +49,3 @@ Configuration files will be placed here.
 <img width="636" height="165" alt="image" src="https://github.com/user-attachments/assets/5f0f4eaa-2d6f-4ecd-99f9-2bb6b9ba5e4d" />
 
 
-
-- [x] No file or screenshot contains passwords, tokens, or private information.
-- [x] Submitted the `week-01` link on Google Classroom before the deadline.
